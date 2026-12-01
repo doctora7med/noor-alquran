@@ -8,7 +8,7 @@ window.NOOR_CONFIG = {
   version: "1.2.1",
   versionCode: 3653,
   apkSizeLabel: "84 ميجا",
-  apkDownloadUrl: "https://github.com/Doc-Ahmed/Noor-AlQuran/releases/download/v1.2.1/Noor-AlQuran-v1.2.1-release.apk",
+  apkDownloadUrl: "https://github.com/doctora7med/noor-alquran/releases/download/v1.2.1/Noor-AlQuran-v1.2.1-release.apk",
   sha256Fingerprint: "47a414c14c48b47bb167c327c956ff762a4afc397e87464212e6c0b2bb55334b",
   developerName: "Doc Ahmed",
   developerTelegramUrl: "https://t.me/v_g_v",
