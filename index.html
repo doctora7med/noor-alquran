@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0B1412" id="metaThemeColor" />
+  <title>نور القرآن — صدقة جارية</title>
+  <meta name="description" content="تطبيق نور القرآن للأندرويد: مصحف المدينة الكامل 604 صفحة أوفلاين 100%، تلاوات خاشعة، أذكار ومسبحة، ومواقيت الصلاة والقبلة — صدقة جارية على روح الأستاذ محمد عبد اللطيف حسونة والأستاذة مرفت عبد الفتاح رحمهما الله." />
+
+  <!-- Open Graph / WhatsApp & Telegram Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ar_EG" />
+  <meta property="og:site_name" content="نور القرآن — Noor Al-Quran" />
+  <meta property="og:title" content="نور القرآن — مصحف كامل أوفلاين وصدقة جارية" />
+  <meta property="og:description" content="صدقة جارية على روح الأستاذ محمد عبد اللطيف حسونة والأستاذة مرفت عبد الفتاح رحمهما الله. مصحف المدينة 604 صفحة أوفلاين 100% ومجاني بلا إعلانات." />
+  <meta property="og:image" content="assets/og-card.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="نور القرآن — Noor Al-Quran" />
+  <meta name="twitter:description" content="صدقة جارية على روح الأستاذ محمد عبد اللطيف حسونة والأستاذة مرفت عبد الفتاح رحمهما الله." />
+  <meta name="twitter:image" content="assets/og-card.png" />
+
+  <!-- Icons -->
+  <link rel="icon" type="image/png" href="assets/icon.png" />
+  <link rel="apple-touch-icon" href="assets/icon.png" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Prevent theme flash before first paint -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('noor_theme');
+        if (saved === 'light' || saved === 'dark') {
+          document.documentElement.setAttribute('data-theme', saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Subtle Rub el Hizb atmospheric background -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="ambient-glow ambient-glow-emerald"></div>
+    <div class="ambient-glow ambient-glow-gold"></div>
+    <svg class="ambient-watermark" viewBox="0 0 240 240" fill="none">
+      <rect x="44" y="44" width="152" height="152" stroke="currentColor" stroke-width="1.5" />
+      <rect x="44" y="44" width="152" height="152" stroke="currentColor" stroke-width="1.5" transform="rotate(45 120 120)" />
+      <circle cx="120" cy="120" r="102" stroke="currentColor" stroke-width="1" />
+    </svg>
+  </div>
+
+  <!-- Top Liquid Glass Navigation Bar -->
+  <header class="top-bar">
+    <div class="top-bar-inner glass-pill">
+      <a href="#top" class="brand-mini" aria-label="نور القرآن">
+        <img src="assets/icon.png" alt="شعار نور القرآن" class="brand-mini-icon" width="34" height="34" />
+        <span class="brand-mini-text">نور القرآن</span>
+      </a>
+      <div class="top-actions">
+        <a href="#dua-section" class="nav-chip">الدعاء</a>
+        <a href="#install-section" class="nav-chip">التثبيت</a>
+        <button type="button" id="themeToggleBtn" class="icon-btn" aria-label="تبديل الوضع الليلي والنهاري" title="تبديل المظهر">
+          <svg id="themeIconSun" class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" hidden>
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg id="themeIconMoon" class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="page-container">
+    <!-- 1. HERO + DEDICATION + SMART DOWNLOAD -->
+    <section class="hero-section">
+      <div class="hero-brand">
+        <div class="hero-icon-ring">
+          <img src="assets/icon.png" alt="أيقونة تطبيق نور القرآن" class="hero-icon" width="96" height="96" />
+        </div>
+        <h1 class="hero-title">نور القرآن</h1>
+        <p class="hero-subtitle-en" dir="ltr">Noor Al-Quran</p>
+        <p class="hero-ayah">﴿ وَرَتِّلِ الْقُرْآنَ تَرْتِيلًا ﴾</p>
+      </div>
+
+      <!-- Memorial Dedication Card -->
+      <div class="glass-card dedication-card">
+        <div class="dedication-badge">صدقة جارية لوجه الله تعالى</div>
+        <p class="dedication-text">
+          صدقة جارية على روح <strong>الأستاذ محمد عبد اللطيف حسونة</strong> و<strong>الأستاذة مرفت عبد الفتاح</strong> رحمهما الله — نسألكم الدعاء لهما بالرحمة والمغفرة
+        </p>
+      </div>
+
+      <!-- Smart Device Download Card -->
+      <div class="glass-card download-card" id="downloadBox">
+        <!-- iOS friendly notice (hidden unless iOS detected) -->
+        <div class="ios-notice" id="iosNotice" hidden>
+          <div class="ios-notice-title">تنبيه لمستخدمي الآيفون (iPhone / iPad)</div>
+          <p class="ios-notice-desc">
+            التطبيق متاح حالياً لهواتف <strong>أندرويد</strong> فقط بصيغة APK. يمكنك مشاركة هذا الرابط لأحبابك ممن يستخدمون أندرويد لنيل الأجر معاً.
+          </p>
+        </div>
+
+        <div class="download-actions">
+          <!-- Primary Download Button (Android/Desktop prominent; turns secondary on iOS) -->
+          <a id="primaryDownloadBtn" class="btn-primary" href="#" rel="noopener noreferrer">
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="7 10 12 15 17 10"></polyline>
+              <line x1="12" y1="15" x2="12" y2="3"></line>
+            </svg>
+            <span id="primaryDownloadLabel">تحميل تطبيق نور القرآن للأندرويد</span>
+          </a>
+
+          <!-- Share Reward Button (becomes primary focus on iOS) -->
+          <button type="button" id="shareRewardBtn" class="btn-secondary">
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="18" cy="5" r="3"></circle>
+              <circle cx="6" cy="12" r="3"></circle>
+              <circle cx="18" cy="19" r="3"></circle>
+              <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+              <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+            </svg>
+            <span id="shareRewardLabel">شارك الأجر</span>
+          </button>
+        </div>
+
+        <!-- Direct fallback share buttons for WhatsApp / Telegram / Copy -->
+        <div class="quick-share-row" aria-label="خيارات المشاركة السريعة">
+          <a id="shareWhatsappLink" class="share-pill" href="#" target="_blank" rel="noopener noreferrer">واتساب</a>
+          <a id="shareTelegramLink" class="share-pill" href="#" target="_blank" rel="noopener noreferrer">تليجرام</a>
+          <button type="button" id="copySiteLinkBtn" class="share-pill">نسخ الرابط</button>
+        </div>
+
+        <!-- Release Meta Badges -->
+        <div class="meta-badges" aria-label="معلومات الإصدار">
+          <span class="meta-badge gold">الإصدار <strong id="metaVersion">1.2.0</strong></span>
+          <span class="meta-badge" id="metaSize">84 ميجا</span>
+          <span class="meta-badge">أوفلاين 100%</span>
+          <span class="meta-badge">مجاني بلا إعلانات</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. INTERACTIVE SADAQAH JARIYAH DUA SECTION -->
+    <section id="dua-section" class="section-block">
+      <div class="section-header">
+        <h2 class="section-title">الدعاء والصدقة الجارية</h2>
+        <p class="section-subtitle">ادعُ لهما بقلبٍ صادق واضغط «آمين»</p>
+      </div>
+
+      <div class="glass-card dua-card">
+        <div class="dua-tabs" role="tablist" aria-label="تصفية الدعاء">
+          <button type="button" class="dua-tab active" role="tab" aria-selected="true" data-recipient="together">دعاء لهما معاً</button>
+          <button type="button" class="dua-tab" role="tab" aria-selected="false" data-recipient="ustadh">دعاء للأستاذ</button>
+          <button type="button" class="dua-tab" role="tab" aria-selected="false" data-recipient="ustadha">دعاء للأستاذة</button>
+        </div>
+
+        <div class="dua-body">
+          <p id="duaText" class="dua-text"></p>
+          <div class="dua-meta-row">
+            <span id="duaSource" class="dua-source"></span>
+            <div class="dua-nav">
+              <button type="button" id="prevDuaBtn" class="mini-circle-btn" aria-label="الدعاء السابق">‹</button>
+              <span id="duaPagerLabel" class="dua-pager-label" dir="ltr">1 / 3</span>
+              <button type="button" id="nextDuaBtn" class="mini-circle-btn" aria-label="الدعاء التالي">›</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="dua-actions">
+          <button type="button" id="ameenBtn" class="btn-ameen">
+            <span>آمين</span>
+            <span class="ameen-count-badge" id="ameenCountBadge">0</span>
+          </button>
+          <button type="button" id="copyDuaBtn" class="btn-outline">
+            <svg class="btn-icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+            </svg>
+            <span>نسخ الدعاء</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. WHY NOOR AL-QURAN? (6 LIQUID GLASS CARDS) -->
+    <section id="features-section" class="section-block">
+      <div class="section-header">
+        <h2 class="section-title">لماذا نور القرآن؟</h2>
+        <p class="section-subtitle">مصمم لخشوع القراءة وهدوء الاستخدام اليومي</p>
+      </div>
+
+      <div class="features-grid">
+        <article class="glass-card feature-card">
+          <div class="feature-icon">📖</div>
+          <h3 class="feature-title">مصحف المدينة الكامل أوفلاين 100%</h3>
+          <p class="feature-desc">الـ 604 صفحة بدقة عالية (<span dir="ltr">1260px</span>) تعمل فوراً من أول لحظة دون الحاجة للاتصال بالإنترنت.</p>
+        </article>
+
+        <article class="glass-card feature-card">
+          <div class="feature-icon">🎙️</div>
+          <h3 class="feature-title">تلاوات خاشعة</h3>
+          <p class="feature-desc">الشيخ محمد صديق المنشاوي (مرتّل) كقارئ أساسي مع إمكانية اختيار وتحميل قراء آخرين.</p>
+        </article>
+
+        <article class="glass-card feature-card">
+          <div class="feature-icon">🔖</div>
+          <h3 class="feature-title">علامات القراءة والختمة</h3>
+          <p class="feature-desc">احفظ موضع قراءتك وعُد إليه بضغطة واحدة من الشاشة الرئيسية مع متابعة ذكية للورد اليومي.</p>
+        </article>
+
+        <article class="glass-card feature-card">
+          <div class="feature-icon">🧭</div>
+          <h3 class="feature-title">مواقيت الصلاة وبوصلة القبلة</h3>
+          <p class="feature-desc">حساب دقيق لمواقيت الصلاة وبوصلة قبلة تعتمد على حساسات الهاتف وتعمل أوفلاين بالكامل.</p>
+        </article>
+
+        <article class="glass-card feature-card">
+          <div class="feature-icon">📿</div>
+          <h3 class="feature-title">الأذكار والمسبحة الموحّدة</h3>
+          <p class="feature-desc">أذكار يومية متكاملة ومسبحة إلكترونية موحّدة للذكر والاستغفار وإهداء الثواب.</p>
+        </article>
+
+        <article class="glass-card feature-card">
+          <div class="feature-icon">🌙</div>
+          <h3 class="feature-title">تجربة نظيفة وهادئة</h3>
+          <p class="feature-desc">وضع ليلي ونهاري متناسق بأسلوب زجاجي مريح للعين، مجاني للأبد، بلا إعلانات ولا تتبّع.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 4. EASY 3-STEP INSTALL GUIDE -->
+    <section id="install-section" class="section-block">
+      <div class="section-header">
+        <h2 class="section-title">طريقة التثبيت في 3 خطوات سهلة</h2>
+        <p class="section-subtitle">تثبيت مباشر وآمن في أقل من دقيقة</p>
+      </div>
+
+      <div class="steps-grid">
+        <div class="glass-card step-card">
+          <div class="step-number">1</div>
+          <h3 class="step-title">حمّل الملف</h3>
+          <p class="step-desc">اضغط زر التحميل في الأعلى وانتظر اكتمال تنزيل ملف التطبيق (<span id="stepSizeText">84 ميجا</span>).</p>
+        </div>
+
+        <div class="glass-card step-card">
+          <div class="step-number">2</div>
+          <h3 class="step-title">ثبّت التطبيق</h3>
+          <p class="step-desc">افتح الملف واضغط «تثبيت»، واسمح بالتثبيت من المتصفح لمرة واحدة إذا طلب هاتفك ذلك.</p>
+        </div>
+
+        <div class="glass-card step-card">
+          <div class="step-number">3</div>
+          <h3 class="step-title">اقرأ أوفلاين فوراً</h3>
+          <p class="step-desc">افتح «نور القرآن» وابدأ القراءة مباشرة في جميع الصفحات الـ 604 دون إنترنت.</p>
+        </div>
+      </div>
+
+      <div class="glass-card reassurance-card">
+        <p class="reassurance-text">
+          <strong>ملاحظة مطمئنة:</strong> ظهور رسالة تنبيه من المتصفح أو أندرويد أمر طبيعي عند تحميل أي تطبيق مباشر بصيغة APK خارج متجر جوجل بلاي، فالتطبيق موقّع رقمياً وخالٍ تماماً من أي برمجيات تتبّع أو إعلانات، ومقدّم كصدقة جارية لوجه الله.
+        </p>
+
+        <details class="tech-accordion">
+          <summary>التحقق التقني من بصمة التوقيع الرسمي (للراغبين)</summary>
+          <div class="tech-accordion-body">
+            <div class="tech-row">
+              <span>رقم الإصدار:</span>
+              <strong id="techVersion" dir="ltr">1.2.0 (3652)</strong>
+            </div>
+            <div class="tech-row tech-sha-row">
+              <span>بصمة الشهادة الرسمية (SHA-256):</span>
+              <code id="techSha256" dir="ltr">47a414c14c48b47bb167c327c956ff762a4afc397e87464212e6c0b2bb55334b</code>
+              <button type="button" id="copyShaBtn" class="mini-copy-btn">نسخ البصمة</button>
+            </div>
+          </div>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <!-- 5. FOOTER -->
+  <footer class="site-footer">
+    <div class="glass-card footer-card">
+      <p class="footer-dedication">
+        صدقة جارية على روح <strong>الأستاذ محمد عبد اللطيف حسونة</strong> و<strong>الأستاذة مرفت عبد الفتاح</strong> رحمهما الله
+      </p>
+      <div class="footer-dev-row">
+        <span class="footer-dev-name">تطوير وبرمجة: <strong id="devNameText">Doc Ahmed</strong></span>
+        <a id="devTelegramBtn" class="btn-telegram" href="https://t.me/v_g_v" target="_blank" rel="noopener noreferrer">
+          <svg class="btn-icon-sm" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/>
+          </svg>
+          <span>تواصل عبر تليجرام</span>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast feedback -->
+  <div id="toastBanner" class="toast-banner" role="status" aria-live="polite" hidden></div>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
